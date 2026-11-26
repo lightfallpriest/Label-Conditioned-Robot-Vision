@@ -221,7 +221,7 @@ https://github.com/Sushmaniresh
 - Label conditioning
 
 ### Ayushman Mishra  
-https://github.com/infinitepriest  
+https://github.com/lightfallpriest  
 - Architecture design
 - Training and evaluation
 - Robotics perspectivization
